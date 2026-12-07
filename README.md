@@ -1,8 +1,8 @@
 ## 你好，我是熊健 👋
 
-全栈工程师，做让人创作的工具。前端写画布和编辑器，后端写服务、接模型、管部署。
+在深圳写代码的全栈工程师。最近的研究方向是 AI。下了班在球场、健身房，或者哪座山上。
 
-Full-stack engineer building creative tools: canvases and editors on the front end; services, model gateways and deployment on the back end.
+Full-stack engineer in Shenzhen, currently digging into AI. Off the clock: basketball, the gym, and whatever mountain is nearby.
 
 ### 在做的项目 / Projects
 
