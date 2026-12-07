@@ -25,4 +25,4 @@ Fixing bugs in an AI coding tool: tests on Windows, git output on non-English sy
 
 TypeScript、React、Next.js、Vue、Konva、Three.js、Node.js、Python、Go、Docker
 
-个人主页 / Website：**<https://xiong12306.github.io>**　｜　我写的观点 / Writing：**<https://xiong12306.github.io/posts/>**
+个人主页 / Website：**<https://xiong12306.github.io>**　｜　写作 / Writing：**<https://xiong12306.github.io/posts/>**
